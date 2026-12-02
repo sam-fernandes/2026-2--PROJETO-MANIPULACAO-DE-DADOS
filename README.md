@@ -4,4 +4,4 @@ Repositório da disciplina de Manipulação de Dados (UFPB) contendo a base de d
 
 ## Base de Dados
 
-O arquivo completo em formato Parquet (`SIH - PB - 2008-01 - 2024-12 - menos colunas.parquet`, 53,8 MB) está disponível na aba **Releases** (`v1.0`).
+O arquivo completo em formato Parquet está disponível na aba [**Releases** (`v1.0`)](https://github.com/sam-fernandes/2026-2--PROJETO-MANIPULACAO-DE-DADOS/releases/tag/v1.0).
